@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анна Иванова | Веб-дизайнер</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">АИ</div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#about" class="nav__link">Обо мне</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Главный экран с именем и фото -->
+        <section class="hero" id="about">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Анна Иванова</h1>
+                    <p class="hero__subtitle">Веб-дизайнер с душой к деталям</p>
+                    <p class="hero__description">Создаю современные, функциональные и эстетичные сайты, которые решают задачи бизнеса и радуют пользователей.</p>
+                    <a href="#contact" class="btn btn--primary">Связаться со мной</a>
+                </div>
+                <div class="hero__image-wrapper">
+                    <div class="hero__image-placeholder">
+                        <svg class="hero__svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="80" fill="#2A3B4C" />
+                            <circle cx="100" cy="80" r="25" fill="#F5F5F5" />
+                            <rect x="75" y="120" width="50" height="30" rx="10" fill="#F5F5F5" />
+                            <circle cx="75" cy="75" r="5" fill="#1F2A36" />
+                            <circle cx="125" cy="75" r="5" fill="#1F2A36" />
+                            <path d="M85 95 Q100 115, 115 95" stroke="#1F2A36" stroke-width="4" fill="none" stroke-linecap="round" />
+                        </svg>
+                        <p class="hero__image-caption">Фото-заглушка</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция с услугами -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section-title">Мои услуги</h2>
+                <div class="services__grid">
+                    <div class="service-card">
+                        <div class="service-card__icon">🎨</div>
+                        <h3 class="service-card__title">Веб-дизайн</h3>
+                        <p class="service-card__description">Разработка уникального дизайна сайтов с учетом ваших пожеланий и современных трендов.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card__icon">✏️</div>
+                        <h3 class="service-card__title">Логотипы</h3>
+                        <p class="service-card__description">Создание запоминающихся логотипов, отражающих суть вашего бренда.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card__icon">⚙️</div>
+                        <h3 class="service-card__title">Поддержка</h3>
+                        <p class="service-card__description">Техническая поддержка и обновление существующих сайтов.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция контактов -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section-title">Свяжитесь со мной</h2>
+                <div class="contact__wrapper">
+                    <div class="contact__info">
+                        <p class="contact__text">Готова обсудить ваш проект и ответить на все вопросы. Напишите мне или позвоните!</p>
+                        <ul class="contact__list">
+                            <li class="contact__item">
+                                <span class="contact__label">Email:</span>
+                                <a href="mailto:anna@design.ru" class="contact__link">anna@design.ru</a>
+                            </li>
+                            <li class="contact__item">
+                                <span class="contact__label">Телефон:</span>
+                                <a href="tel:+71234567890" class="contact__link">+7 (123) 456-78-90</a>
+                            </li>
+                            <li class="contact__item">
+                                <span class="contact__label">Соцсети:</span>
+                                <div class="contact__socials">
+                                    <a href="#" class="contact__social-link" aria-label="Telegram">📱</a>
+                                    <a href="#" class="contact__social-link" aria-label="WhatsApp">💬</a>
+                                    <a href="#" class="contact__social-link" aria-label="Instagram">📷</a>
+                                </div>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary btn--large">Написать в Telegram</a>
+                    </div>
+                    <div class="contact__form-wrapper">
+                        <form class="contact__form" id="contactForm">
+                            <input type="text" class="form__input" placeholder="Ваше имя" required>
+                            <input type="email" class="form__input" placeholder="Ваш email" required>
+                            <textarea class="form__textarea" placeholder="Ваше сообщение" rows="4" required></textarea>
+                            <button type="submit" class="btn btn--primary btn--full">Отправить</button>
+                        </form>
+                        <p class="form__note">*Форма для демонстрации, отправка не настроена</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <p class="footer__copyright">© 2026 Анна Иванова. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
